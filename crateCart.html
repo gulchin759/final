@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kart sifarişi</title>
+    <link rel="stylesheet" href="crateCart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <header>
+        <button>Ana səhifə</button>
+        <h1>Kart sifarişi</h1>
+    </header>
+
+    <main>
+        <div class="main-block">
+            <form>
+                <p>Şəxsi məlumatlar</p>
+                <div class="cart-info">
+                    <input type="text" required placeholder="Ad">
+                    <input type="text" required placeholder="Soyad">
+                    <input type="text" required placeholder="Ata adı">
+                    <input type="date" required>
+
+                    <input type="text" placeholder="FIN kod (7 simvol)" maxlength="7" required>
+                    <input type="text" placeholder="Şəxsiyyət vəsiqəsi seryasi" required>
+                </div>
+
+                <p>Əlaqə Məlumatları</p>
+                <div class="relation-info">
+                    <input type="tel" placeholder="Telefon (+994 xx xxx xx xx)" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Yaşayış ünvanı" required>
+
+                </div>
+                <p>Kart Seçimi</p>
+                <div class="cart-choose">
+                    <select required>
+                        <option value="">Kart növü seç</option>
+                        <option>Debet (Virtual)</option>
+                    </select>
+
+                    <select required>
+                        <option value="">Valyuta seç</option>
+                        <option>AZN</option>
+                        <option>USD</option>
+                        <option>EUR</option>
+                    </select>
+
+                    <select required>
+                        <option value="">Kart müddəti</option>
+                        <option>3 il</option>
+                        <option>5 il</option>
+                    </select>
+                </div>
+                <br>
+                    <label class="check">
+                        <p>
+                            Məlumatların doğruluğunu təsdiqləyirəm
+
+                        </p>
+                        
+                        <input type="checkbox" required  class="chek1">
+                    </label>
+                <button type="submit" id="btn">Kart Sifariş Et</button>
+            </form>
+        </div>
+
+    </main>
+<script src="crateCart.js"></script>
+</body>
+
+</html>

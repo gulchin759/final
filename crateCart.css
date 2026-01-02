@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+
+}
+
+header h1 {
+    text-align: center;
+    /* padding: 2rem;
+    background-color: rgb(243, 227, 123); */
+
+}
+
+form input {
+    padding: 0.7rem;
+    background-color: white;
+    border-radius: 0.8rem;
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+form {
+    background-color: rgb(243, 227, 123);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 1rem;
+    margin: 2rem;
+    border-radius: 0.8rem;
+    border: none;
+    box-shadow: 0 7px 10px black;
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    font-size: 1.5rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.cart-choose {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+.cart-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+.relation-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+form select {
+
+    background-color: rgb(237, 229, 11);
+    border-radius: 0.3rem;
+    width: 100%;
+    color: rgb(0, 0, 0);
+    outline: none;
+    padding: 1rem;
+    border: none;
+
+}
+
+.check {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+
+}
+
+.checkbox {
+    display: flex;
+    justify-content: center;
+}
+
+.chek1 {
+    width: 25%;
+}
+
+#btn {
+    padding: 1rem;
+    border-radius: 0.8rem;
+    border: none;
+    background-color: rgb(237, 229, 11);
+    margin-bottom: 2rem;
+}
+
+.main-block {
+    width: 100%;
+}
+header button{
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: rgb(243, 227, 123);
+    border-radius: 0.8rem;
+    border:none;
+    box-shadow: 1px 7px 10px black;
+
+    position: absolute;
+        left: 2rem;
+        top: 1rem;
+        
+
+}

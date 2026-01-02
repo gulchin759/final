@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GFF</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header>
+        <img src="gfflogo.png" alt="logo" id="logo-img">
+        <ul id="header-ul">
+            <li class="header-li">Ana Səhifə</li>
+            <li class="header-li">Sevimli heyvanlar</li>
+            <li class="header-li">Xəritə</li>
+            <li class="header-li">Haqqımızda </li>
+        </ul>
+        <div id="menu">
+            <i class="fa-solid fa-list"></i>
+        </div>
+            <button id="header-btn">Daxil ol</button>
+
+    </header>
+    <Nav>
+        <ul id="menu-ul">
+            <li class="header-li">Ana Səhifə</li>
+            <li class="header-li">Sevimli heyvanlar</li>
+            <li class="header-li">Xəritə</li>
+            <li class="header-li">Haqqımızda </li>
+        </ul>
+    </Nav>
+
+    <main>
+        <section class="section-1">
+            <h5 id="h5">İnteraktiv heyvan yemləmə platforması</h5>
+            <h1 id="h1">Dünya Heyvanlarını Yemləyin</h1>
+
+            <p id="text">
+                Dünyanın hər guşəsində yaşayan heyvanları bizim platformamız vasitəsilə yemləmyə onlara qayğiınızı
+                göstərə bilərsiniz .Bu canlıların qəhramanına çevrilmək sizin əlinizdədir.
+            </p>
+        </section>
+        <img src="main.png" alt="a" class="wold">
+
+        <section class="section-2">
+            <div class="div"><b> Ulduz Sistemi⭐ </b> <br> Hər yemləməyə görə ulduz qazanın</div>
+            <div class="div"> <b>Dünya Xəritəsi🌍 </b><br> Heyvanların yaşadığı yerləri kəşf edin </div>
+            <div class="div"> <b> Heyvan Növü 🐾</b> <br> Bütün qitələrdən müxtəlif heyvanlar </div>
+        </section>
+        <section class="section-3">
+            <h1>Heyvanları Seçin və Yemləyin </h1> <br>
+            <p>Hər heyvana yem verərək ulduz qazanın</p>
+
+            <input type="search" id="search">
+            <div class="blocks">
+                <!-- heyvanlar burda yerlesir -->
+            </div>
+            <div id="not-find">Bazamızda belə bir heyvan yoxdur</div>
+
+        </section>
+        <section class="secund-page">
+            <div>
+                <h1>Əməliyyat məlumatları</h1>
+                <!-- ulduzlar bloku -->
+                <section class="star-section">
+                    <p id="satar_word"> 1AZN = 1<i class="fa-solid fa-star"></i>
+                        və 20 <i class="fa-solid fa-star"></i> ilə 1 heyvanı pulsuz yemləmək şansı</p>
+                    <div id="star-animal-div">
+                        <p id="p-icon-star"><i class="fa-regular fa-face-grin-stars"></i></p>
+                        <p id="star-word">Ulduzunuzun sayı:</p>
+                        <p id="star-count">0</p>
+                    </div>
+                </section>
+
+                <p class="note">
+                    Heyvan yemləmək üçün əvvəlcə bizdən <a href="crateCart.html">kart alın</a> , karta balans yükləyin
+                    və yemləməni həyata keçirin.
+                </p>
+                <p class="goods">
+                    Qeyd:Sizin xərclədiyiniz məbləğin 10% bizim şirkətimizin hesabna köçür
+                </p>
+
+
+                <div>
+                    <button class="zero_star"> Ulduzu sıfırla</button>
+                </div>
+        </section>
+        <!-- //sevimli heyvan blocku -->
+        <div id="favorite-animal-div">
+            <p id="p-icon-favorite"><i class="fa-solid fa-bookmark"></i></p>
+            <p id="favorite-word">Sevimli heyvanınız:</p>
+            <p id="favorite-count">0</p>
+        </div>
+
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

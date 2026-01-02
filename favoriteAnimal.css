@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffdef8;
+    font-family: "Roboto", sans-serif;
+
+}
+
+header {
+    color: aliceblue;
+    background-color: rgb(188 24 170);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.5rem;
+
+
+}
+
+
+#logo-img {
+    width: 5rem;
+    padding-left: 0.5rem;
+
+
+}
+
+
+
+#header-ul {
+    /* display: none; */
+    display: flex;
+    gap: 0.7rem;
+}
+
+.header-li {
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.header-li:hover {
+    color: rgb(59, 17, 54);
+}
+
+#header-btn:hover {
+    background-color: rgba(2, 211, 141, 0.389);
+    border: 0.1em solid white;
+    color: white;
+}
+
+#header-btn {
+
+    padding: 0.6rem;
+    font-size: 0.9rem;
+    color: rgb(188 24 170);
+
+    background-color: white;
+    border-radius: 0.7rem;
+    border: none;
+
+display: none;
+}
+
+#menu {
+    display: none;
+}
+
+#menu-ul {
+    display: none;
+    background-color: rgb(188 24 170);
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+    top: -0.5rem;
+    color: white;
+    margin: auto;
+    border: none;
+
+
+}
+
+
+
+
+
+.about_logo {
+    width: 50vh;
+    border-radius: 3.6rem;
+    box-shadow: 0px 10px 24px black;
+}
+
+
+
+h1 {
+
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.animal {
+    width: 15rem;
+}
+
+.block {
+    margin-top: 3rem;
+    background-color: rgb(255, 146, 243);
+    padding: 1rem;
+    border: none;
+    border-radius: 0.4rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+
+    margin-left: 8vw;
+    width: 16rem;
+}
+
+.block:hover {
+    position: relative;
+    bottom: 1rem;
+    transform: scale(1.1);
+}
+
+.animal-btn {
+    padding: 1rem;
+    width: 10rem;
+    border: none;
+    background-color: white;
+    margin-top: 1rem;
+    border-radius: 2.6rem;
+}
+
+
+.favContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    text-align: center;
+
+}
+
+.animal-btn:hover {
+    background-color: grey;
+}
+
+.alert {
+    background-color: #b67e31;
+    color: wheat;
+    border-radius: 1rem;
+    box-shadow: 0 1px 4px 10px #817a7a;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 17rem;
+    margin: auto;
+    margin-top: 6rem;
+    font-weight: 800;
+}
+
+
+
+.block img {
+    width: 13rem;
+    height: 8rem;
+    border-radius: 0.4rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+#p-icon-favorite {
+    font-size: 1rem;
+}
+
+#favorite-word {
+    font-size: 1rem;
+}
+
+#favorite-count {
+    font-size: 1rem;
+}
+
+
+
+
+.fa-solid.fa-heart {
+    font-size: 2.3rem;
+    position: relative;
+    top: 0.5rem;
+}
+
+main{
+        margin-bottom: 3rem;
+}
+
+
+
+
+
+
+
+
+
+@media(min-width: 300px) and (max-width: 767px) {
+    #header-ul {
+        display: none;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    #menu :hover {
+        color: white;
+    }
+
+    .favContainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    .block {
+        margin-left: 2vw;
+    }
+}
+
+    @media(min-width: 768px) and (max-width: 1024px) {
+        .favContainer {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            text-align: center;
+
+        }
+    }
